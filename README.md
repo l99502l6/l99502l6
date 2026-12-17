@@ -67,6 +67,8 @@ One-year research visit hosted by UTA, where most of the work on the generalized
 | 2024 | **Excellence Award**, Youngnam Mathematical Society (YNMS) Research Presentation |
 | 2023 | **Encouragement Award**, Youngnam Mathematical Society (YNMS) Research Presentation |
 | 2023 | **Presentation Excellence Award**, The 14th KOOK-TAPU Joint Seminar on Knots and Related Topics and The 16th Graduate Student Workshop on Mathematics |
+| 2021 | **Dean's List**, College of Natural Sciences, Kyungpook National University — awarded to the college's top students by grades |
+| 2020 | **Future Mathematician Scholarship**, Kyungpook National University — awarded for outstanding grades in mathematics |
 
 ---
 
