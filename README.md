@@ -1,23 +1,21 @@
 # Jiyoung Oh (오지영)
 
-Ph.D. Student, Department of Mathematics, Kyungpook National University, Daegu, Republic of Korea
-(Advisor: Prof. Sunghwan Moon)
-
 **Research interests** — Inverse problems and tomography: computerized tomography, conical Radon transforms, photoacoustic tomography, generalized spherical means.
 
-- Email: <dhwldud0124@knu.ac.kr>
-- ORCID: [0009-0007-6564-4711](https://orcid.org/0009-0007-6564-4711)
+**Email** — <dhwldud0124@knu.ac.kr>\
+**ORCID** — [0009-0007-6564-4711](https://orcid.org/0009-0007-6564-4711)
 
 ---
 
 ## Education
 
-| Period            | Degree                     | Institution                   |
-| ----------------- | -------------------------- | ----------------------------- |
-| 2023.09 – present | Ph.D. student, Mathematics | Kyungpook National University |
-| 2021.09 – 2023.08 | M.S., Mathematics          | Kyungpook National University |
-| 2014.03 – 2021.02 | B.S., Mathematics          | Kyungpook National University |
+| Period                       | Degree             | Institution                   |
+| ---------------------------- | ------------------ | ----------------------------- |
+| 2023.09 – 2027.02 (expected) | Ph.D., Mathematics | Kyungpook National University |
+| 2021.09 – 2023.08            | M.S., Mathematics  | Kyungpook National University |
+| 2014.03 – 2021.02            | B.S., Mathematics  | Kyungpook National University |
 
+Ph.D. thesis: *Inversion formulas for Radon-type transforms in tomography* (Advisor: Prof. Sunghwan Moon)\
 M.S. thesis: *Inversions of the (exponential) Radon transform using the Herglotz wave function* (Advisor: Prof. Sunghwan Moon)
 
 ---
@@ -72,21 +70,21 @@ One-year research visit hosted by UTA, where most of the work on the generalized
 
 ---
 
-## Talks
+## Presentations
 
 - 2026.10 — *A generalized spherical mean and its inversion on the unit sphere*, Korean Mathematical Society (KMS), Gwangju, South Korea
 - 2026.08 — *Generalized spherical mean associated with the generalized Darboux equation and its applications*, Workshop for Young Mathematicians in Korea (WYMK), Daejeon, South Korea
 - 2026.07 — *Generalized Spherical Mean and its properties*, The 17th KOOK-TAPU Joint Seminar on Knots and Related Topics and The 19th Graduate Student Workshop on Mathematics, Osaka, Japan
-- 2026.07 — *Reconstruction method based on Fourier series for attenuated photoacoustic tomography in a circular geometry*, Youngnam Mathematical Society (YNMS), Busan, South Korea
+- 2026.07 — *Reconstruction method based on Fourier series for attenuated photoacoustic tomography in a circular geometry*, Youngnam Mathematical Society (YNMS), Busan, South Korea (poster)
 - 2024.10 — *Reconstruction of the initial data in the wave equation using two boundary measurements on any bounded domain*, Korean Mathematical Society (KMS), Suwon, South Korea
 - 2024.08 — *An inversion formula for the attenuated conical Radon transform on a class of cones*, The 15th KOOK-TAPU Joint Seminar on Knots and Related Topics and The 17th Graduate Student Workshop on Mathematics, Osaka, Japan
-- 2024.06 — *An analytic inversion formula for the attenuated Radon transform on a class of cones*, Youngnam Mathematical Society (YNMS), Busan, South Korea
+- 2024.06 — *An analytic inversion formula for the attenuated Radon transform on a class of cones*, Youngnam Mathematical Society (YNMS), Busan, South Korea (poster)
 - 2023.08 — *Inversion of the exponential Radon transform using the Herglotz wave function*, Sakura Exchange Program in Science, Matsue, Japan
 - 2023.07 — *Inversion of the exponential Radon transform using the Herglotz wave function*, The 14th KOOK-TAPU Joint Seminar on Knots and Related Topics and The 16th Graduate Student Workshop on Mathematics, Busan, South Korea
-- 2023.07 — *The Herglotz wave function and the exponential Radon transform*, Youngnam Mathematical Society (YNMS), Daegu, South Korea
-- 2023.06 — *The Herglotz wave function and the exponential Radon transform*, The 18th International Conference of Korean Women in Mathematical Sciences (KWMS), Seoul, South Korea
-- 2023.04 — *Orthonormal function series formula for inversion of the exponential Radon transform*, Korean Mathematical Society (KMS), Daejeon, South Korea
-- 2022.11 — *Orthonormal function series formula for inversion of the (exponential) Radon transform*, Korean Society for Industrial and Applied Mathematics (KSIAM), Jeju, South Korea
+- 2023.07 — *The Herglotz wave function and the exponential Radon transform*, Youngnam Mathematical Society (YNMS), Daegu, South Korea (poster)
+- 2023.06 — *The Herglotz wave function and the exponential Radon transform*, The 18th International Conference of Korean Women in Mathematical Sciences (KWMS), Seoul, South Korea (poster)
+- 2023.04 — *Orthonormal function series formula for inversion of the exponential Radon transform*, Korean Mathematical Society (KMS), Daejeon, South Korea (poster)
+- 2022.11 — *Orthonormal function series formula for inversion of the (exponential) Radon transform*, Korean Society for Industrial and Applied Mathematics (KSIAM), Jeju, South Korea (poster)
 
 ---
 
