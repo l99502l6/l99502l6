@@ -59,12 +59,12 @@ One-year research visit hosted by UTA, where most of the work on the generalized
 | Year | Award                                                                                                          |
 | ---- | -------------------------------------------------------------------------------------------------------------- |
 | 2026 | **Originality Award**, 2026 Forecasting Network Fall Workshop, Korea Disease Control and Prevention Agency (KDCA) and Korean Society for Preventive Medicine |
-| 2026 | **Award for Young Mathematicians**, The 17th KOOK-TAPU Joint Seminar on Knots and Related Topics and The 19th Graduate Student Workshop on Mathematics |
+| 2026 | **Award for Young Mathematicians**, The 19th Graduate Student Workshop on Mathematics, Osaka Metropolitan University |
 | 2026 | **Grand Prize**, Youngnam Mathematical Society (YNMS) Research Presentation |
 | 2026 | **Grand Prize**, KNU Research Trend Analysis Competition, Kyungpook National University |
 | 2024 | **Excellence Award**, Youngnam Mathematical Society (YNMS) Research Presentation |
 | 2023 | **Encouragement Award**, Youngnam Mathematical Society (YNMS) Research Presentation |
-| 2023 | **Presentation Excellence Award**, The 14th KOOK-TAPU Joint Seminar on Knots and Related Topics and The 16th Graduate Student Workshop on Mathematics |
+| 2023 | **Award for Presentation Excellence**, The 16th KNU-OMU-PNU Joint Workshop for graduate students |
 | 2021 | **Dean's List**, College of Natural Sciences, Kyungpook National University — awarded to the college's top students by grades |
 | 2020 | **Future Mathematician Scholarship**, Kyungpook National University — awarded for outstanding grades in major courses |
 
@@ -79,7 +79,7 @@ One-year research visit hosted by UTA, where most of the work on the generalized
 - 2024.10 — *Reconstruction of the initial data in the wave equation using two boundary measurements on any bounded domain*, Korean Mathematical Society (KMS), Suwon, South Korea
 - 2024.08 — *An inversion formula for the attenuated conical Radon transform on a class of cones*, The 15th KOOK-TAPU Joint Seminar on Knots and Related Topics and The 17th Graduate Student Workshop on Mathematics, Osaka, Japan
 - 2024.06 — *An analytic inversion formula for the attenuated Radon transform on a class of cones*, Youngnam Mathematical Society (YNMS), Busan, South Korea (poster)
-- 2023.08 — *Inversion of the exponential Radon transform using the Herglotz wave function*, Sakura Exchange Program in Science, Matsue, Japan
+- 2023.08 — *Inversion of the exponential Radon transform using the Herglotz wave function*, JST Sakura Science Exchange Program, Shimane University, Matsue, Japan
 - 2023.07 — *Inversion of the exponential Radon transform using the Herglotz wave function*, The 14th KOOK-TAPU Joint Seminar on Knots and Related Topics and The 16th Graduate Student Workshop on Mathematics, Busan, South Korea
 - 2023.07 — *The Herglotz wave function and the exponential Radon transform*, Youngnam Mathematical Society (YNMS), Daegu, South Korea (poster)
 - 2023.06 — *The Herglotz wave function and the exponential Radon transform*, The 18th International Conference of Korean Women in Mathematical Sciences (KWMS), Seoul, South Korea (poster)
