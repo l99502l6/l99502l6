@@ -1,6 +1,6 @@
 # Jiyoung Oh (오지영)
 
-**Research interests** — Inverse problems and tomography: computerized tomography, conical Radon transforms, photoacoustic tomography, generalized spherical means.
+**Research interests** — Inverse problems and tomography: Radon transforms, spherical means, wave forward operator, photoacoustic tomography.
 
 **Email** — <dhwldud0124@knu.ac.kr>\
 **ORCID** — [0009-0007-6564-4711](https://orcid.org/0009-0007-6564-4711)
