@@ -95,6 +95,7 @@ One-year research visit hosted by UTA, where most of the work on the generalized
 - 2026.09 — 2026 Forecasting Network Fall Workshop, Korea Disease Control and Prevention Agency (KDCA) and Korean Society for Preventive Medicine, Korea University, Seoul, South Korea
 - 2026.08 — Korean Mathematical Society (KMS) Yeongnam Branch AI Summer School, Pusan National University, Busan, South Korea
 - 2025.03 — SIAM Conference on Computational Science and Engineering (CSE25), Fort Worth Convention Center, Fort Worth, TX, USA
+- 2023.08 — JST Sakura Science Exchange Program, Shimane University, Matsue, Japan
 - 2023.08 — International Congress on Industrial and Applied Mathematics (ICIAM 2023), Waseda University, Tokyo, Japan
 - 2021.12 — Korean Society for Industrial and Applied Mathematics (KSIAM) Fall Conference, BEXCO, Busan, South Korea
 
