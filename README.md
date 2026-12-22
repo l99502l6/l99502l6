@@ -37,6 +37,7 @@ M.S. thesis: *Inversions of the (exponential) Radon transform using the Herglotz
 **In preparation**
 
 - J. Seo, **J. Oh**, S. Moon. *On the Generalized Spherical Mean at a Fixed Radius.*
+- **J. Oh**. *Generalized spherical mean for a variable sound speed.*
 
 ---
 
