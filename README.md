@@ -44,7 +44,7 @@ M.S. thesis: *Inversions of the (exponential) Radon transform using the Herglotz
 ## Research Experience
 
 **University of Texas at Arlington (UTA), Arlington, TX, USA** — Visiting Student Researcher · 2025.01 – 2026.01\
-One-year research visit hosted by UTA, where most of the work on the generalized spherical mean was carried out.
+One-year research visit hosted by UTA, where most of the work on the generalized spherical mean (Publication 1, Inverse Problems 2026) was carried out.
 
 ---
 
