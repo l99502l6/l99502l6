@@ -54,6 +54,7 @@ One-year research visit hosted by UTA, where most of the work on the generalized
 
 **Kyungpook National University** — Teaching Assistant
 
+- Fall 2026 — Topics in Applied Mathematics 2
 - Spring 2026 — Applied Mathematics 1
 - Spring 2024 — Mathematics I, Mathematics II, Ordinary Differential Equations 1, Complex Analysis 1 with Practice
 - Fall 2023 — Mathematics II
