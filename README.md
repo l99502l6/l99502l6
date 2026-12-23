@@ -50,6 +50,17 @@ One-year research visit hosted by UTA, where most of the work on the generalized
 
 ---
 
+## Teaching Assistantships
+
+**Kyungpook National University** — Teaching Assistant
+
+- Spring 2026 — Applied Mathematics 1
+- Spring 2024 — Mathematics I, Mathematics II, Ordinary Differential Equations 1, Complex Analysis 1 with Practice
+- Fall 2023 — Mathematics II
+- Spring 2023 — Mathematics I
+
+---
+
 ## Fellowships and Grants
 
 - **BK21 FOUR International Joint Research Fellowship for Outstanding Graduate Students** · 2025.01 – 2026.01\
