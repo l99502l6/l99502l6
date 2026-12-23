@@ -59,6 +59,7 @@ One-year research visit hosted by UTA, where most of the work on the generalized
 - Spring 2024 — Mathematics I, Mathematics II, Ordinary Differential Equations 1, Complex Analysis 1 with Practice
 - Fall 2023 — Mathematics II
 - Spring 2023 — Mathematics I
+- Fall 2022 — Linear Algebra 2
 
 ---
 
