@@ -79,7 +79,7 @@ UTA에서 1년간 방문 연구를 하며 일반화된 구면평균 연구(논�
 - 2026.10 — *A generalized spherical mean and its inversion on the unit sphere*, 대한수학회(KMS), 광주
 - 2026.08 — *A generalized spherical mean and its inversion on a hyperplane*, Workshop for Young Mathematicians in Korea (WYMK), 대전
 - 2026.07 — *Generalized Spherical Mean and its properties*, The 17th KOOK-TAPU Joint Seminar on Knots and Related Topics and The 19th Graduate Student Workshop on Mathematics, 일본 오사카
-- 2026.07 — *Reconstruction method based on Fourier series for attenuated photoacoustic tomography in a circular geometry*, 영남수학회(YNMS), 부산 (포스터)
+- 2026.07 — *Mode-Decomposition-Based Reconstruction for Photoacoustic Tomography in Attenuating Media*, 영남수학회(YNMS), 부산 (포스터)
 - 2024.10 — *Reconstruction of the initial data in the wave equation using two boundary measurements on any bounded domain*, 대한수학회(KMS), 수원
 - 2024.08 — *An inversion formula for the attenuated conical Radon transform on a class of cones*, The 15th KOOK-TAPU Joint Seminar on Knots and Related Topics and The 17th Graduate Student Workshop on Mathematics, 일본 오사카
 - 2024.06 — *An analytic inversion formula for the attenuated Radon transform on a class of cones*, 영남수학회(YNMS), 부산 (포스터)
