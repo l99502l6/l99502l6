@@ -79,7 +79,7 @@ One-year research visit hosted by UTA, where most of the work on the generalized
 - 2026.10 — *A generalized spherical mean and its inversion on the unit sphere*, Korean Mathematical Society (KMS), Gwangju, South Korea
 - 2026.08 — *A generalized spherical mean and its inversion on a hyperplane*, Workshop for Young Mathematicians in Korea (WYMK), Daejeon, South Korea
 - 2026.07 — *Generalized Spherical Mean and its properties*, The 17th KOOK-TAPU Joint Seminar on Knots and Related Topics and The 19th Graduate Student Workshop on Mathematics, Osaka, Japan
-- 2026.07 — *Reconstruction method based on Fourier series for attenuated photoacoustic tomography in a circular geometry*, Youngnam Mathematical Society (YNMS), Busan, South Korea (poster)
+- 2026.07 — *Mode-Decomposition-Based Reconstruction for Photoacoustic Tomography in Attenuating Media*, Youngnam Mathematical Society (YNMS), Busan, South Korea (poster)
 - 2024.10 — *Reconstruction of the initial data in the wave equation using two boundary measurements on any bounded domain*, Korean Mathematical Society (KMS), Suwon, South Korea
 - 2024.08 — *An inversion formula for the attenuated conical Radon transform on a class of cones*, The 15th KOOK-TAPU Joint Seminar on Knots and Related Topics and The 17th Graduate Student Workshop on Mathematics, Osaka, Japan
 - 2024.06 — *An analytic inversion formula for the attenuated Radon transform on a class of cones*, Youngnam Mathematical Society (YNMS), Busan, South Korea (poster)
