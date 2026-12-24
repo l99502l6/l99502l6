@@ -126,6 +126,7 @@ Mentored an undergraduate mathematics student through a six-month project on dee
 - 2025.03 — SIAM Conference on Computational Science and Engineering (CSE25), Fort Worth Convention Center, Fort Worth, TX, USA
 - 2023.08 — JST Sakura Science Exchange Program, Shimane University, Matsue, Japan
 - 2023.08 — International Congress on Industrial and Applied Mathematics (ICIAM 2023), Waseda University, Tokyo, Japan
+- 2022.06 — Youngnam Mathematical Society (YNMS) Annual Meeting, Dong-A University, Busan, South Korea
 - 2021.12 — Korean Society for Industrial and Applied Mathematics (KSIAM) Fall Conference, BEXCO, Busan, South Korea
 
 ---
