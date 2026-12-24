@@ -48,7 +48,7 @@ M.S. thesis: *Inversions of the (exponential) Radon transform using the Herglotz
 **MIRA Lab (Mathematical Imaging, Reconstruction & AI), Kyungpook National University, Daegu, South Korea** — Graduate Student Researcher · 2021.09 – present\
 Advisor: Prof. Sunghwan Moon. Participated in the lab's NRF-funded research projects, including Basic Research Laboratory (BRL) projects.
 
-**University of Texas at Arlington (UTA), Arlington, TX, USA** — Visiting Student Researcher · 2025.01 – 2026.01\
+**University of Texas at Arlington (UTA), Arlington, TX, USA** — Research Scholar · 2025.01 – 2026.01\
 One-year research visit hosted by UTA, where most of the work on the generalized spherical mean (Publication 1, Inverse Problems 2026) was carried out.
 
 ---
