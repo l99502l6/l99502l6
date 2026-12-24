@@ -126,6 +126,7 @@ UTA에서 1년간 방문 연구를 하며 일반화된 구면평균 연구(논�
 - 2025.03 — SIAM Conference on Computational Science and Engineering (CSE25), Fort Worth Convention Center, 미국 텍사스주 포트워스
 - 2023.08 — JST Sakura Science Exchange Program, 시마네대학교, 일본 마쓰에
 - 2023.08 — International Congress on Industrial and Applied Mathematics (ICIAM 2023), 와세다대학교, 일본 도쿄
+- 2022.06 — 영남수학회(YNMS) 정기총회 및 연구발표회, 동아대학교, 부산
 - 2021.12 — 한국산업응용수학회(KSIAM) 추계학술대회, 벡스코, 부산
 
 ---
