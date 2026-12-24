@@ -77,6 +77,8 @@ Mentored an undergraduate mathematics student through a six-month project on dee
 
 - **BK21 FOUR International Joint Research Fellowship for Outstanding Graduate Students** · 2025.01 – 2026.01\
   National Research Foundation of Korea (NRF) and the Ministry of Education of Korea. Funded the one-year research visit to the University of Texas at Arlington.
+- **BK21 FOUR Graduate Research Scholarship** · Fall 2021, Fall 2022 – Fall 2024, Spring 2026 – Fall 2026\
+  National Research Foundation of Korea (NRF) and the Ministry of Education of Korea. Research scholarship for participating graduate students of the BK21 FOUR education and research group in mathematical sciences at Kyungpook National University.
 
 ---
 
