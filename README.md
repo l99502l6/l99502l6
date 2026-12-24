@@ -66,6 +66,13 @@ Research assistantship in the School of Mathematics, supervised by Prof. Sunghwa
 
 ---
 
+## Mentoring
+
+**Kyungpook National University** — Graduate Student Mentor, Undergraduate Research Internship Program, College of Natural Sciences · 2024.06 – 2024.12\
+Mentored an undergraduate mathematics student through a six-month project on deep learning architectures based on universal approximation theory, with Prof. Sunghwan Moon as faculty advisor.
+
+---
+
 ## Fellowships and Grants
 
 - **BK21 FOUR International Joint Research Fellowship for Outstanding Graduate Students** · 2025.01 – 2026.01\
