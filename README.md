@@ -48,6 +48,9 @@ M.S. thesis: *Inversions of the (exponential) Radon transform using the Herglotz
 **University of Texas at Arlington (UTA), Arlington, TX, USA** — Visiting Student Researcher · 2025.01 – 2026.01\
 One-year research visit hosted by UTA, where most of the work on the generalized spherical mean (Publication 1, Inverse Problems 2026) was carried out.
 
+**Kyungpook National University, Daegu, South Korea** — Research Assistant · 2022.03 – 2022.08\
+Research assistantship in the School of Mathematics, supervised by Prof. Sunghwan Moon.
+
 ---
 
 ## Teaching Assistantships
