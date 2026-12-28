@@ -61,8 +61,8 @@ Host: Prof. Souvik Roy. One-year research visit at UTA, where most of the work o
 - Spring 2026 — Applied Mathematics 1
 - Spring 2024 — Calculus I, Calculus II, Ordinary Differential Equation 1, Complex Analysis 1 and Seminar
 - Fall 2023 — Calculus II
-- Spring 2023 — Calculus I
-- Fall 2022 — Linear Algebra 2
+- Spring 2023 — Applied Mathematics 1
+- Fall 2022 — Calculus II
 
 ---
 
