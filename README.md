@@ -11,11 +11,11 @@
 
 ## Education
 
-| Period                       | Degree             | Institution                   |
-| ---------------------------- | ------------------ | ----------------------------- |
-| 2023.09 – 2027.02 (expected) | Ph.D., Mathematics | Kyungpook National University |
-| 2021.09 – 2023.08            | M.S., Mathematics  | Kyungpook National University |
-| 2014.03 – 2021.02            | B.S., Mathematics  | Kyungpook National University |
+| Period                       | Degree             | Institution                                                              |
+| ---------------------------- | ------------------ | ------------------------------------------------------------------------ |
+| 2023.09 – 2027.02 (expected) | Ph.D., Mathematics | Kyungpook National University                                            |
+| 2021.09 – 2023.08            | M.S., Mathematics  | Kyungpook National University                                            |
+| 2014.03 – 2021.02            | B.S., Mathematics  | Kyungpook National University — graduated one year early (six semesters) |
 
 Ph.D. thesis: *Inversion formulas for Radon-type transforms in tomography* (Advisor: Prof. Sunghwan Moon)\
 M.S. thesis: *Inversions of the (exponential) Radon transform using the Herglotz wave function* (Advisor: Prof. Sunghwan Moon)
