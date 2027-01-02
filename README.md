@@ -69,7 +69,7 @@ Host: Prof. Souvik Roy. One-year research visit at UTA, where most of the work o
 ## Mentoring
 
 **Kyungpook National University** — Graduate Student Mentor, Undergraduate Research Internship Program, College of Natural Sciences · 2024.06 – 2024.12\
-Mentored an undergraduate mathematics student through a six-month project on deep learning architectures based on universal approximation theory, with Prof. Sunghwan Moon as faculty advisor.
+Mentored an undergraduate mathematics student through a six-month project on deep learning architectures based on universal approximation theory. The results were presented at the college's undergraduate research conference in basic sciences.
 
 ---
 
